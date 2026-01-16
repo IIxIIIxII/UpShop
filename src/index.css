@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #070609;
+  color: #EDEDED;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Новая цветовая палитра */
+:root {
+  --primary-bg: #070609;
+  --primary-text: #EDEDED;
+  --accent-green: #236A58;
+  --accent-orange: #ce7656;
+  --accent-teal: #3EA085;
+  --accent-red: #5D171B;
+  --card-bg: rgba(255, 255, 255, 0.05);
+  --card-border: rgba(237, 237, 237, 0.1);
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Кнопки */
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent-teal), var(--accent-green));
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+  background: linear-gradient(135deg, var(--accent-green), var(--accent-teal));
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--accent-teal);
+  color: var(--accent-teal);
+}
+
+.btn-outline:hover {
+  background: var(--accent-teal);
+  color: white;
+}
+
+.btn-danger {
+  background: var(--accent-red);
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #4a1216;
+}
+
+/* Карточки */
+.card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease;
+  border: 1px solid var(--card-border);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Формы */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: var(--primary-text);
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid rgba(237, 237, 237, 0.2);
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+  background: rgba(237, 237, 237, 0.1);
+  color: var(--primary-text);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--accent-teal);
+}
+
+/* Уведомления */
+.alert {
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+  text-align: center;
+}
+
+.alert-success {
+  background-color: rgba(35, 106, 88, 0.2);
+  color: #8bffde;
+  border: 1px solid var(--accent-green);
+}
+
+.alert-error {
+  background-color: rgba(93, 23, 27, 0.2);
+  color: #ff8b8b;
+  border: 1px solid var(--accent-red);
+}

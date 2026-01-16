@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Jurassic World Hammond Collection Stegosaurus",
+    "category": "Динозавры",
+    "price": 6000,
+    "images": [
+      "/images/dino1.jpg",
+      "/images/dino2.jpg",
+      "/images/dino3.jpg"
+    ],
+    "description": "Фигурка стегозавра из серии \"Jurassic World\" от Hammond Collection, \"Затерянный мир\" и \"Jurassic World\", большая фигурка динозавра.",
+    "stock": 15,
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "name": "Lego Fortnite Battle Bus",
+    "category": "Fortnite",
+    "price": 18000,
+    "images": [
+      "/images/LegoBus1.png",
+      "/images/LegoBus2.png",
+      "/images/LegoBus3.png"
+    ],
+    "description": "Фантазийные приключения с видеоиграми LEGO® Fortnite Battle Bus (77073) понравились фанатам в течение 10 лет. Этот набор — это популярная игра для всех геймеров, которые любят крутые игры в Fortnite.",
+    "stock": 25,
+    "rating": 5.0
+  },
+  {
+    "id": 3,
+    "name": "Снежный шар по Гарри Поттеру",
+    "category": "Гарри Поттер",
+    "price": 1800,
+    "images": [
+      "/images/hpSnow1.jpg"
+    ],
+    "description": "Снежный шар по Гарри Поттеру",
+    "stock": 8,
+    "rating": 5.0
+  }
+]

@@ -1,0 +1,23 @@
+.account {
+  padding: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.account h1 {
+  color: #003366;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.account-info {
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.account-info p {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}

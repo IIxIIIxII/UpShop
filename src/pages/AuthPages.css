@@ -1,0 +1,251 @@
+.admin-page {
+  padding-top: 40px;
+}
+
+.admin-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+@media (max-width: 1200px) {
+  .admin-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.admin-form-section,
+.admin-products-section {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 30px;
+  border: 1px solid rgba(237, 237, 237, 0.1);
+}
+
+.admin-form-section h2,
+.admin-products-section h2 {
+  color: #EDEDED;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid rgba(237, 237, 237, 0.2);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.image-input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.image-input-group .form-control {
+  flex: 1;
+  background: rgba(237, 237, 237, 0.1);
+  color: #EDEDED;
+}
+
+.image-input-group .btn {
+  white-space: nowrap;
+}
+
+.image-previews {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.image-preview {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.remove-image-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 24px;
+  height: 24px;
+  background: rgba(239, 68, 68, 0.9);
+  border: none;
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.remove-image-btn:hover {
+  background: #dc2626;
+}
+
+.form-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.form-actions .btn {
+  flex: 1;
+  min-width: 150px;
+}
+
+.products-table-container {
+  overflow-x: auto;
+  margin-bottom: 30px;
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.products-table thead {
+  background: linear-gradient(135deg, var(--accent-green), var(--accent-teal));
+}
+
+.products-table th {
+  color: white;
+  font-weight: 600;
+  text-align: left;
+  padding: 20px;
+  white-space: nowrap;
+}
+
+.products-table tbody tr {
+  border-bottom: 1px solid rgba(237, 237, 237, 0.2);
+  transition: background-color 0.3s ease;
+  color: rgba(237, 237, 237, 0.7);
+}
+
+.products-table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.products-table tbody tr.editing {
+  background-color: rgba(206, 118, 86, 0.2);
+}
+
+.products-table td {
+  padding: 20px;
+}
+
+.category-badge {
+  background: var(--accent-green);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.stock-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.stock-badge.in-stock {
+  background: rgba(35, 106, 88, 0.3);
+  color: #8bffde;
+}
+
+.stock-badge.out-of-stock {
+  background: rgba(93, 23, 27, 0.3);
+  color: #ff8b8b;
+}
+
+.table-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.action-btn {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.edit-btn {
+  background: rgba(62, 160, 133, 0.3);
+  color: var(--accent-teal);
+}
+
+.edit-btn:hover {
+  background: rgba(62, 160, 133, 0.5);
+}
+
+.delete-btn {
+  background: rgba(93, 23, 27, 0.3);
+  color: var(--accent-red);
+}
+
+.delete-btn:hover {
+  background: rgba(93, 23, 27, 0.5);
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid rgba(237, 237, 237, 0.1);
+}
+
+.stat-card h3 {
+  color: rgba(237, 237, 237, 0.7);
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.stat-value {
+  color: var(--accent-teal);
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+}
